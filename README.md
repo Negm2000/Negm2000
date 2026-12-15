@@ -41,7 +41,6 @@
 | [Cancer subtype CNN](https://github.com/Negm2000/cancer-histopathology) | Team entry that placed 4th of 196 in breast-cancer subtype classification. | PyTorch |
 | [Harbour crane modal analysis (FEM)](https://github.com/Negm2000/Harbour-Crane-FEM) | Finite-element model of a harbour crane: natural frequencies and modes below 10 Hz, frequency responses, and a structural change that cut vertical acceleration at the boom tip by 65% for 5% more mass. | MATLAB |
 | [ESP32 energy budget, MQTT/CoAP, LoRaWAN](https://github.com/Negm2000/IoT-challenges) | Battery life of a simulated ESP32 parking sensor from supplied power traces; CoAP and MQTT packet-capture analysis; Node-RED/MQTT/ThingSpeak flow; LoRaWAN capacity model. | Python, MATLAB, Node-RED |
-| [Streaming log parser (Danfoss challenge)](https://github.com/Negm2000/Danfoss-Challenge) | Log parser that turns messy, multi-line log files into JSON, streaming line by line so memory stays flat on very large files. | C# |
 | [Snakes & Ladders in C++](https://github.com/Negm2000/snakes-and-ladders-cpp) | Four-player Snakes & Ladders with Monopoly-style cards, power-ups and a board editor. Team course project; I wrote the play-mode actions and save/load. | C++ |
 
 </details>
